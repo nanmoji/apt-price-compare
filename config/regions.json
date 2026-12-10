@@ -1,0 +1,23 @@
+{
+  "description": "국토교통부 실거래가 수집 대상 시군구 목록. enabled를 true로 바꾸면 수도권 전체로 바로 확장됩니다.",
+  "regions": [
+    { "code": "11680", "sido": "서울특별시", "name": "강남구", "tier": 1, "enabled": true },
+    { "code": "11650", "sido": "서울특별시", "name": "서초구", "tier": 1, "enabled": true },
+    { "code": "41290", "sido": "경기도", "name": "과천시", "tier": 2, "enabled": true },
+    { "code": "11440", "sido": "서울특별시", "name": "마포구", "tier": 2, "enabled": true },
+    { "code": "41135", "sido": "경기도", "name": "성남시 분당구", "tier": 2, "enabled": true },
+
+    { "code": "11710", "sido": "서울특별시", "name": "송파구", "tier": 1, "enabled": false },
+    { "code": "11170", "sido": "서울특별시", "name": "용산구", "tier": 1, "enabled": false },
+    { "code": "11200", "sido": "서울특별시", "name": "성동구", "tier": 2, "enabled": false },
+    { "code": "11470", "sido": "서울특별시", "name": "양천구", "tier": 2, "enabled": false },
+    { "code": "11560", "sido": "서울특별시", "name": "영등포구", "tier": 3, "enabled": false },
+    { "code": "11590", "sido": "서울특별시", "name": "동작구", "tier": 3, "enabled": false },
+    { "code": "11740", "sido": "서울특별시", "name": "강동구", "tier": 3, "enabled": false },
+    { "code": "11350", "sido": "서울특별시", "name": "노원구", "tier": 4, "enabled": false },
+    { "code": "41117", "sido": "경기도", "name": "수원시 영통구", "tier": 3, "enabled": false },
+    { "code": "41465", "sido": "경기도", "name": "용인시 수지구", "tier": 3, "enabled": false },
+    { "code": "41173", "sido": "경기도", "name": "안양시 동안구", "tier": 3, "enabled": false },
+    { "code": "28185", "sido": "인천광역시", "name": "연수구", "tier": 4, "enabled": false }
+  ]
+}

@@ -1,0 +1,57 @@
+name: Update MOLIT Apartment Data
+
+on:
+  schedule:
+    # 매주 월·목 오전 6시 (KST = UTC+9 -> 21:00 UTC)
+    - cron: '0 21 * * 0,3'
+  workflow_dispatch:
+    inputs:
+      months:
+        description: '수집할 최근 개월 수 (초기 적재 시 36~60, 평상시 2)'
+        required: true
+        default: '2'
+      regions:
+        description: '특정 시군구 코드만 수집 (비우면 config/regions.json 활성 지역 전체)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch MOLIT trade data
+        env:
+          MOLIT_API_KEY: ${{ secrets.MOLIT_API_KEY }}
+        run: |
+          if [ -z "$MOLIT_API_KEY" ]; then
+            echo "MOLIT_API_KEY secret이 설정되지 않아 건너뜁니다."
+            exit 0
+          fi
+          ARGS="--months=${{ github.event.inputs.months || '2' }}"
+          if [ -n "${{ github.event.inputs.regions }}" ]; then
+            ARGS="$ARGS --regions=${{ github.event.inputs.regions }}"
+          fi
+          node scripts/fetch-molit.mjs $ARGS
+
+      - name: Commit and push updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add public/data/
+          if git diff --staged --quiet; then
+            echo "변경된 데이터가 없습니다."
+          else
+            git commit -m "chore(data): update MOLIT apartment price series"
+            git push
+          fi

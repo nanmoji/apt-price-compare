@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:33:29.771Z",
+  "generatedAt": "2026-12-13T22:02:08.084Z",
   "source": "molit",
   "regions": [
     {
@@ -861,6 +861,20 @@
       "totalTrades": 34
     },
     {
+      "id": "11680-현대1차(12,13,21,22,31,32,33동)-135",
+      "regionCode": "11680",
+      "regionName": "강남구",
+      "dong": "압구정동",
+      "name": "현대1차(12,13,21,22,31,32,33동)",
+      "areaBand": 135,
+      "builtYear": 1976,
+      "latestMonth": "2026-11",
+      "latestPrice": 592500,
+      "avgPrice12m": 577458,
+      "monthsCount": 17,
+      "totalTrades": 20
+    },
+    {
       "id": "11680-신현대12차-110",
       "regionCode": "11680",
       "regionName": "강남구",
@@ -971,20 +985,6 @@
       "avgPrice12m": 454250,
       "monthsCount": 13,
       "totalTrades": 21
-    },
-    {
-      "id": "11680-현대1차(12,13,21,22,31,32,33동)-135",
-      "regionCode": "11680",
-      "regionName": "강남구",
-      "dong": "압구정동",
-      "name": "현대1차(12,13,21,22,31,32,33동)",
-      "areaBand": 135,
-      "builtYear": 1976,
-      "latestMonth": "2026-11",
-      "latestPrice": 570000,
-      "avgPrice12m": 575583,
-      "monthsCount": 17,
-      "totalTrades": 19
     },
     {
       "id": "11680-미성2차-140",
@@ -1827,20 +1827,6 @@
       "totalTrades": 14
     },
     {
-      "id": "11680-삼성동힐스테이트 1단지-114",
-      "regionCode": "11680",
-      "regionName": "강남구",
-      "dong": "삼성동",
-      "name": "삼성동힐스테이트 1단지",
-      "areaBand": 114,
-      "builtYear": 2008,
-      "latestMonth": "2025-07",
-      "latestPrice": 455000,
-      "avgPrice12m": 383594,
-      "monthsCount": 8,
-      "totalTrades": 13
-    },
-    {
       "id": "11650-아크로리버뷰신반포-74",
       "regionCode": "11650",
       "regionName": "서초구",
@@ -2427,6 +2413,20 @@
       "avgPrice12m": 373643,
       "monthsCount": 7,
       "totalTrades": 7
+    },
+    {
+      "id": "11680-삼성동힐스테이트 1단지-114",
+      "regionCode": "11680",
+      "regionName": "강남구",
+      "dong": "삼성동",
+      "name": "삼성동힐스테이트 1단지",
+      "areaBand": 114,
+      "builtYear": 2008,
+      "latestMonth": "2026-11",
+      "latestPrice": 410000,
+      "avgPrice12m": 386528,
+      "monthsCount": 9,
+      "totalTrades": 14
     },
     {
       "id": "11650-방배신삼호-165",
@@ -4067,6 +4067,20 @@
       "totalTrades": 12
     },
     {
+      "id": "11680-한보미도맨션2-84",
+      "regionCode": "11680",
+      "regionName": "강남구",
+      "dong": "대치동",
+      "name": "한보미도맨션2",
+      "areaBand": 84,
+      "builtYear": 1985,
+      "latestMonth": "2026-11",
+      "latestPrice": 347500,
+      "avgPrice12m": 322250,
+      "monthsCount": 16,
+      "totalTrades": 22
+    },
+    {
       "id": "11680-대치현대-114",
       "regionCode": "11680",
       "regionName": "강남구",
@@ -4107,20 +4121,6 @@
       "avgPrice12m": 336125,
       "monthsCount": 19,
       "totalTrades": 33
-    },
-    {
-      "id": "11680-한보미도맨션2-84",
-      "regionCode": "11680",
-      "regionName": "강남구",
-      "dong": "대치동",
-      "name": "한보미도맨션2",
-      "areaBand": 84,
-      "builtYear": 1985,
-      "latestMonth": "2026-11",
-      "latestPrice": 345000,
-      "avgPrice12m": 322042,
-      "monthsCount": 16,
-      "totalTrades": 21
     },
     {
       "id": "11680-개포주공5단지-55",
@@ -4739,6 +4739,20 @@
       "totalTrades": 11
     },
     {
+      "id": "11650-반포리체-59",
+      "regionCode": "11650",
+      "regionName": "서초구",
+      "dong": "반포동",
+      "name": "반포리체",
+      "areaBand": 59,
+      "builtYear": 2010,
+      "latestMonth": "2026-11",
+      "latestPrice": 326000,
+      "avgPrice12m": 340708,
+      "monthsCount": 39,
+      "totalTrades": 88
+    },
+    {
       "id": "11680-개포주공6단지-84",
       "regionCode": "11680",
       "regionName": "강남구",
@@ -4821,20 +4835,6 @@
       "avgPrice12m": 254000,
       "monthsCount": 6,
       "totalTrades": 7
-    },
-    {
-      "id": "11650-반포리체-59",
-      "regionCode": "11650",
-      "regionName": "서초구",
-      "dong": "반포동",
-      "name": "반포리체",
-      "areaBand": 59,
-      "builtYear": 2010,
-      "latestMonth": "2026-11",
-      "latestPrice": 325000,
-      "avgPrice12m": 340625,
-      "monthsCount": 39,
-      "totalTrades": 87
     },
     {
       "id": "11650-반포래미안아이파크-59",
@@ -5271,6 +5271,34 @@
       "totalTrades": 6
     },
     {
+      "id": "41135-시범삼성-190",
+      "regionCode": "41135",
+      "regionName": "성남시 분당구",
+      "dong": "서현동",
+      "name": "시범삼성",
+      "areaBand": 190,
+      "builtYear": 1991,
+      "latestMonth": "2026-11",
+      "latestPrice": 314000,
+      "avgPrice12m": 265675,
+      "monthsCount": 13,
+      "totalTrades": 23
+    },
+    {
+      "id": "11680-은마-74",
+      "regionCode": "11680",
+      "regionName": "강남구",
+      "dong": "대치동",
+      "name": "은마",
+      "areaBand": 74,
+      "builtYear": 1979,
+      "latestMonth": "2026-11",
+      "latestPrice": 313000,
+      "avgPrice12m": 344396,
+      "monthsCount": 53,
+      "totalTrades": 207
+    },
+    {
       "id": "11680-롯데캐슬프레미어-84",
       "regionCode": "11680",
       "regionName": "강남구",
@@ -5297,20 +5325,6 @@
       "avgPrice12m": 292083,
       "monthsCount": 20,
       "totalTrades": 31
-    },
-    {
-      "id": "11680-은마-74",
-      "regionCode": "11680",
-      "regionName": "강남구",
-      "dong": "대치동",
-      "name": "은마",
-      "areaBand": 74,
-      "builtYear": 1979,
-      "latestMonth": "2026-11",
-      "latestPrice": 312500,
-      "avgPrice12m": 344354,
-      "monthsCount": 53,
-      "totalTrades": 206
     },
     {
       "id": "11680-목련타운-99",
@@ -5423,20 +5437,6 @@
       "avgPrice12m": 256417,
       "monthsCount": 21,
       "totalTrades": 24
-    },
-    {
-      "id": "41135-시범삼성-190",
-      "regionCode": "41135",
-      "regionName": "성남시 분당구",
-      "dong": "서현동",
-      "name": "시범삼성",
-      "areaBand": 190,
-      "builtYear": 1991,
-      "latestMonth": "2026-11",
-      "latestPrice": 310000,
-      "avgPrice12m": 265342,
-      "monthsCount": 13,
-      "totalTrades": 22
     },
     {
       "id": "11680-개포한신-110",
@@ -7441,20 +7441,6 @@
       "totalTrades": 82
     },
     {
-      "id": "11680-도곡렉슬-59",
-      "regionCode": "11680",
-      "regionName": "강남구",
-      "dong": "도곡동",
-      "name": "도곡렉슬",
-      "areaBand": 59,
-      "builtYear": 2006,
-      "latestMonth": "2026-11",
-      "latestPrice": 273000,
-      "avgPrice12m": 276688,
-      "monthsCount": 40,
-      "totalTrades": 114
-    },
-    {
       "id": "11650-중앙하이츠-74",
       "regionCode": "11650",
       "regionName": "서초구",
@@ -7803,6 +7789,20 @@
       "avgPrice12m": 267545,
       "monthsCount": 11,
       "totalTrades": 14
+    },
+    {
+      "id": "11680-도곡렉슬-59",
+      "regionCode": "11680",
+      "regionName": "강남구",
+      "dong": "도곡동",
+      "name": "도곡렉슬",
+      "areaBand": 59,
+      "builtYear": 2006,
+      "latestMonth": "2026-11",
+      "latestPrice": 267500,
+      "avgPrice12m": 276229,
+      "monthsCount": 40,
+      "totalTrades": 115
     },
     {
       "id": "11680-대림-84",
@@ -11991,20 +11991,6 @@
       "totalTrades": 34
     },
     {
-      "id": "41135-푸른마을(벽산)-99",
-      "regionCode": "41135",
-      "regionName": "성남시 분당구",
-      "dong": "수내동",
-      "name": "푸른마을(벽산)",
-      "areaBand": 99,
-      "builtYear": 1992,
-      "latestMonth": "2026-08",
-      "latestPrice": 218000,
-      "avgPrice12m": 156438,
-      "monthsCount": 14,
-      "totalTrades": 22
-    },
-    {
       "id": "41135-한솔마을(3단지)(한일)-135",
       "regionCode": "41135",
       "regionName": "성남시 분당구",
@@ -12115,6 +12101,20 @@
       "avgPrice12m": 173358,
       "monthsCount": 23,
       "totalTrades": 32
+    },
+    {
+      "id": "41135-푸른마을(벽산)-99",
+      "regionCode": "41135",
+      "regionName": "성남시 분당구",
+      "dong": "수내동",
+      "name": "푸른마을(벽산)",
+      "areaBand": 99,
+      "builtYear": 1992,
+      "latestMonth": "2026-11",
+      "latestPrice": 217000,
+      "avgPrice12m": 163104,
+      "monthsCount": 15,
+      "totalTrades": 23
     },
     {
       "id": "41135-느티마을(4단지)(공무원)-65",
@@ -12439,20 +12439,6 @@
       "totalTrades": 9
     },
     {
-      "id": "11680-두산위브1단지-84",
-      "regionCode": "11680",
-      "regionName": "강남구",
-      "dong": "논현동",
-      "name": "두산위브1단지",
-      "areaBand": 84,
-      "builtYear": 2004,
-      "latestMonth": "2026-06",
-      "latestPrice": 212000,
-      "avgPrice12m": 191000,
-      "monthsCount": 6,
-      "totalTrades": 7
-    },
-    {
       "id": "11440-우성-140",
       "regionCode": "11440",
       "regionName": "마포구",
@@ -12691,6 +12677,20 @@
       "totalTrades": 9
     },
     {
+      "id": "41135-판교원마을11단지(힐스테이트)-114",
+      "regionCode": "41135",
+      "regionName": "성남시 분당구",
+      "dong": "판교동",
+      "name": "판교원마을11단지(힐스테이트)",
+      "areaBand": 114,
+      "builtYear": 2009,
+      "latestMonth": "2026-11",
+      "latestPrice": 209750,
+      "avgPrice12m": 177563,
+      "monthsCount": 14,
+      "totalTrades": 19
+    },
+    {
       "id": "11650-엠브이아파트-84",
       "regionCode": "11650",
       "regionName": "서초구",
@@ -12702,20 +12702,6 @@
       "latestPrice": 209500,
       "avgPrice12m": 191250,
       "monthsCount": 16,
-      "totalTrades": 18
-    },
-    {
-      "id": "41135-판교원마을11단지(힐스테이트)-114",
-      "regionCode": "41135",
-      "regionName": "성남시 분당구",
-      "dong": "판교동",
-      "name": "판교원마을11단지(힐스테이트)",
-      "areaBand": 114,
-      "builtYear": 2009,
-      "latestMonth": "2026-11",
-      "latestPrice": 209500,
-      "avgPrice12m": 177542,
-      "monthsCount": 14,
       "totalTrades": 18
     },
     {
@@ -12761,6 +12747,20 @@
       "totalTrades": 13
     },
     {
+      "id": "11650-서초더샵포레-99",
+      "regionCode": "11650",
+      "regionName": "서초구",
+      "dong": "내곡동",
+      "name": "서초더샵포레",
+      "areaBand": 99,
+      "builtYear": 2014,
+      "latestMonth": "2026-12",
+      "latestPrice": 209000,
+      "avgPrice12m": 184792,
+      "monthsCount": 21,
+      "totalTrades": 33
+    },
+    {
       "id": "11440-펜트라우스-114",
       "regionCode": "11440",
       "regionName": "마포구",
@@ -12787,20 +12787,6 @@
       "avgPrice12m": 142111,
       "monthsCount": 9,
       "totalTrades": 11
-    },
-    {
-      "id": "11650-서초더샵포레-99",
-      "regionCode": "11650",
-      "regionName": "서초구",
-      "dong": "내곡동",
-      "name": "서초더샵포레",
-      "areaBand": 99,
-      "builtYear": 2014,
-      "latestMonth": "2026-11",
-      "latestPrice": 208500,
-      "avgPrice12m": 181375,
-      "monthsCount": 20,
-      "totalTrades": 32
     },
     {
       "id": "41135-푸른마을(쌍용)-84",
@@ -12941,6 +12927,20 @@
       "avgPrice12m": 151795,
       "monthsCount": 10,
       "totalTrades": 11
+    },
+    {
+      "id": "11680-두산위브1단지-84",
+      "regionCode": "11680",
+      "regionName": "강남구",
+      "dong": "논현동",
+      "name": "두산위브1단지",
+      "areaBand": 84,
+      "builtYear": 2004,
+      "latestMonth": "2026-11",
+      "latestPrice": 207000,
+      "avgPrice12m": 193286,
+      "monthsCount": 7,
+      "totalTrades": 8
     },
     {
       "id": "41135-상록마을(라이프2차)-84",
@@ -13965,20 +13965,6 @@
       "totalTrades": 68
     },
     {
-      "id": "11680-성원대치2단지아파트-49",
-      "regionCode": "11680",
-      "regionName": "강남구",
-      "dong": "개포동",
-      "name": "성원대치2단지아파트",
-      "areaBand": 49,
-      "builtYear": 1992,
-      "latestMonth": "2026-11",
-      "latestPrice": 197000,
-      "avgPrice12m": 207104,
-      "monthsCount": 39,
-      "totalTrades": 94
-    },
-    {
       "id": "11440-마포자이더센트리지(102동~112동)-59",
       "regionCode": "11440",
       "regionName": "마포구",
@@ -14453,6 +14439,20 @@
       "avgPrice12m": 164333,
       "monthsCount": 6,
       "totalTrades": 6
+    },
+    {
+      "id": "11680-성원대치2단지아파트-49",
+      "regionCode": "11680",
+      "regionName": "강남구",
+      "dong": "개포동",
+      "name": "성원대치2단지아파트",
+      "areaBand": 49,
+      "builtYear": 1992,
+      "latestMonth": "2026-12",
+      "latestPrice": 193000,
+      "avgPrice12m": 206854,
+      "monthsCount": 40,
+      "totalTrades": 96
     },
     {
       "id": "11680-도곡우성아파트-74",
@@ -15785,6 +15785,20 @@
       "totalTrades": 18
     },
     {
+      "id": "41135-힐스테이트판교엘포레A4BL-135",
+      "regionCode": "41135",
+      "regionName": "성남시 분당구",
+      "dong": "대장동",
+      "name": "힐스테이트판교엘포레A4BL",
+      "areaBand": 135,
+      "builtYear": 2021,
+      "latestMonth": "2026-11",
+      "latestPrice": 182500,
+      "avgPrice12m": 172667,
+      "monthsCount": 21,
+      "totalTrades": 33
+    },
+    {
       "id": "11680-수서-59",
       "regionCode": "11680",
       "regionName": "강남구",
@@ -16035,20 +16049,6 @@
       "avgPrice12m": 129633,
       "monthsCount": 9,
       "totalTrades": 10
-    },
-    {
-      "id": "41135-힐스테이트판교엘포레A4BL-135",
-      "regionCode": "41135",
-      "regionName": "성남시 분당구",
-      "dong": "대장동",
-      "name": "힐스테이트판교엘포레A4BL",
-      "areaBand": 135,
-      "builtYear": 2021,
-      "latestMonth": "2026-11",
-      "latestPrice": 180000,
-      "avgPrice12m": 172458,
-      "monthsCount": 21,
-      "totalTrades": 32
     },
     {
       "id": "41135-정든마을(4단지)(우성)-99",
@@ -16863,20 +16863,6 @@
       "totalTrades": 7
     },
     {
-      "id": "41135-파크타운(대림)-59",
-      "regionCode": "41135",
-      "regionName": "성남시 분당구",
-      "dong": "수내동",
-      "name": "파크타운(대림)",
-      "areaBand": 59,
-      "builtYear": 1993,
-      "latestMonth": "2026-11",
-      "latestPrice": 172500,
-      "avgPrice12m": 119033,
-      "monthsCount": 18,
-      "totalTrades": 24
-    },
-    {
       "id": "11440-대흥동태영아파트-59",
       "regionCode": "11440",
       "regionName": "마포구",
@@ -16888,7 +16874,7 @@
       "latestPrice": 172000,
       "avgPrice12m": 162042,
       "monthsCount": 39,
-      "totalTrades": 121
+      "totalTrades": 122
     },
     {
       "id": "41135-판교원마을12단지(힐스테이트)-120",
@@ -17099,6 +17085,20 @@
       "avgPrice12m": 157833,
       "monthsCount": 6,
       "totalTrades": 7
+    },
+    {
+      "id": "41135-파크타운(대림)-59",
+      "regionCode": "41135",
+      "regionName": "성남시 분당구",
+      "dong": "수내동",
+      "name": "파크타운(대림)",
+      "areaBand": 59,
+      "builtYear": 1993,
+      "latestMonth": "2026-12",
+      "latestPrice": 170000,
+      "avgPrice12m": 125950,
+      "monthsCount": 19,
+      "totalTrades": 25
     },
     {
       "id": "41135-샛별마을(동성)-84",
@@ -17505,20 +17505,6 @@
       "avgPrice12m": 130050,
       "monthsCount": 10,
       "totalTrades": 14
-    },
-    {
-      "id": "41135-한솔마을(6단지)(주공)-59",
-      "regionCode": "41135",
-      "regionName": "성남시 분당구",
-      "dong": "정자동",
-      "name": "한솔마을(6단지)(주공)",
-      "areaBand": 59,
-      "builtYear": 1995,
-      "latestMonth": "2026-11",
-      "latestPrice": 167500,
-      "avgPrice12m": 140875,
-      "monthsCount": 29,
-      "totalTrades": 67
     },
     {
       "id": "41135-산운마을13단지(태영)-84",
@@ -17995,6 +17981,20 @@
       "avgPrice12m": 144521,
       "monthsCount": 37,
       "totalTrades": 102
+    },
+    {
+      "id": "41135-한솔마을(6단지)(주공)-59",
+      "regionCode": "41135",
+      "regionName": "성남시 분당구",
+      "dong": "정자동",
+      "name": "한솔마을(6단지)(주공)",
+      "areaBand": 59,
+      "builtYear": 1995,
+      "latestMonth": "2026-12",
+      "latestPrice": 162000,
+      "avgPrice12m": 146167,
+      "monthsCount": 30,
+      "totalTrades": 68
     },
     {
       "id": "41135-장미마을(코오롱)1-84",
@@ -18865,6 +18865,20 @@
       "totalTrades": 13
     },
     {
+      "id": "41135-이매촌(삼성)-59",
+      "regionCode": "41135",
+      "regionName": "성남시 분당구",
+      "dong": "이매동",
+      "name": "이매촌(삼성)",
+      "areaBand": 59,
+      "builtYear": 1994,
+      "latestMonth": "2026-11",
+      "latestPrice": 154750,
+      "avgPrice12m": 110325,
+      "monthsCount": 14,
+      "totalTrades": 22
+    },
+    {
       "id": "11650-호반써밋서초파크뷰(토지임대부아파트)-84",
       "regionCode": "11650",
       "regionName": "서초구",
@@ -18891,20 +18905,6 @@
       "avgPrice12m": 144250,
       "monthsCount": 31,
       "totalTrades": 75
-    },
-    {
-      "id": "41135-이매촌(삼성)-59",
-      "regionCode": "41135",
-      "regionName": "성남시 분당구",
-      "dong": "이매동",
-      "name": "이매촌(삼성)",
-      "areaBand": 59,
-      "builtYear": 1994,
-      "latestMonth": "2026-11",
-      "latestPrice": 154500,
-      "avgPrice12m": 110304,
-      "monthsCount": 14,
-      "totalTrades": 21
     },
     {
       "id": "41290-주공4-74",
@@ -19101,20 +19101,6 @@
       "avgPrice12m": 121722,
       "monthsCount": 9,
       "totalTrades": 11
-    },
-    {
-      "id": "41135-까치마을(2단지)(주공)-59",
-      "regionCode": "41135",
-      "regionName": "성남시 분당구",
-      "dong": "구미동",
-      "name": "까치마을(2단지)(주공)",
-      "areaBand": 59,
-      "builtYear": 1995,
-      "latestMonth": "2026-11",
-      "latestPrice": 153000,
-      "avgPrice12m": 143642,
-      "monthsCount": 45,
-      "totalTrades": 104
     },
     {
       "id": "41135-푸른마을(쌍용)-59",
@@ -20475,6 +20461,20 @@
       "totalTrades": 29
     },
     {
+      "id": "11440-상암월드컵파크7단지-84",
+      "regionCode": "11440",
+      "regionName": "마포구",
+      "dong": "상암동",
+      "name": "상암월드컵파크7단지",
+      "areaBand": 84,
+      "builtYear": 2005,
+      "latestMonth": "2026-11",
+      "latestPrice": 140250,
+      "avgPrice12m": 133208,
+      "monthsCount": 37,
+      "totalTrades": 72
+    },
+    {
       "id": "11680-신동아(22)-35",
       "regionCode": "11680",
       "regionName": "강남구",
@@ -20487,20 +20487,6 @@
       "avgPrice12m": 126525,
       "monthsCount": 35,
       "totalTrades": 66
-    },
-    {
-      "id": "11440-상암월드컵파크7단지-84",
-      "regionCode": "11440",
-      "regionName": "마포구",
-      "dong": "상암동",
-      "name": "상암월드컵파크7단지",
-      "areaBand": 84,
-      "builtYear": 2005,
-      "latestMonth": "2026-11",
-      "latestPrice": 140000,
-      "avgPrice12m": 133188,
-      "monthsCount": 37,
-      "totalTrades": 71
     },
     {
       "id": "11440-경남아너스빌-84",
@@ -21511,6 +21497,20 @@
       "totalTrades": 9
     },
     {
+      "id": "11440-울트라월드컵(참누리)-59",
+      "regionCode": "11440",
+      "regionName": "마포구",
+      "dong": "중동",
+      "name": "울트라월드컵(참누리)",
+      "areaBand": 59,
+      "builtYear": 2006,
+      "latestMonth": "2026-11",
+      "latestPrice": 124500,
+      "avgPrice12m": 99100,
+      "monthsCount": 10,
+      "totalTrades": 11
+    },
+    {
       "id": "41135-무지개(5단지)(청구)-59",
       "regionCode": "41135",
       "regionName": "성남시 분당구",
@@ -21649,20 +21649,6 @@
       "avgPrice12m": 95504,
       "monthsCount": 28,
       "totalTrades": 43
-    },
-    {
-      "id": "11440-울트라월드컵(참누리)-59",
-      "regionCode": "11440",
-      "regionName": "마포구",
-      "dong": "중동",
-      "name": "울트라월드컵(참누리)",
-      "areaBand": 59,
-      "builtYear": 2006,
-      "latestMonth": "2026-07",
-      "latestPrice": 122500,
-      "avgPrice12m": 96278,
-      "monthsCount": 9,
-      "totalTrades": 10
     },
     {
       "id": "41135-효자촌(대창)-84",
@@ -22330,11 +22316,11 @@
       "name": "무지개(12단지)(주공)",
       "areaBand": 49,
       "builtYear": 1995,
-      "latestMonth": "2026-10",
-      "latestPrice": 106900,
-      "avgPrice12m": 84200,
-      "monthsCount": 37,
-      "totalTrades": 89
+      "latestMonth": "2026-11",
+      "latestPrice": 106700,
+      "avgPrice12m": 88133,
+      "monthsCount": 38,
+      "totalTrades": 90
     },
     {
       "id": "11440-월드컵아이파크(667)-59",
@@ -22517,6 +22503,20 @@
       "avgPrice12m": 96192,
       "monthsCount": 37,
       "totalTrades": 102
+    },
+    {
+      "id": "41135-까치마을(2단지)(주공)-59",
+      "regionCode": "41135",
+      "regionName": "성남시 분당구",
+      "dong": "구미동",
+      "name": "까치마을(2단지)(주공)",
+      "areaBand": 59,
+      "builtYear": 1995,
+      "latestMonth": "2026-12",
+      "latestPrice": 101000,
+      "avgPrice12m": 142683,
+      "monthsCount": 46,
+      "totalTrades": 105
     },
     {
       "id": "11440-대림2-59",
@@ -22785,20 +22785,6 @@
       "totalTrades": 19
     },
     {
-      "id": "11440-대명-59",
-      "regionCode": "11440",
-      "regionName": "마포구",
-      "dong": "연남동",
-      "name": "대명",
-      "areaBand": 59,
-      "builtYear": 1995,
-      "latestMonth": "2026-10",
-      "latestPrice": 89500,
-      "avgPrice12m": 81746,
-      "monthsCount": 13,
-      "totalTrades": 17
-    },
-    {
       "id": "11440-망원동동원데쟈뷰-84",
       "regionCode": "11440",
       "regionName": "마포구",
@@ -22965,6 +22951,20 @@
       "avgPrice12m": 79963,
       "monthsCount": 18,
       "totalTrades": 28
+    },
+    {
+      "id": "11440-대명-59",
+      "regionCode": "11440",
+      "regionName": "마포구",
+      "dong": "연남동",
+      "name": "대명",
+      "areaBand": 59,
+      "builtYear": 1995,
+      "latestMonth": "2026-12",
+      "latestPrice": 84000,
+      "avgPrice12m": 81763,
+      "monthsCount": 14,
+      "totalTrades": 18
     },
     {
       "id": "11650-방배아크로타워-59",
@@ -23891,20 +23891,6 @@
       "totalTrades": 11
     },
     {
-      "id": "11650-풍림아이원플러스-35",
-      "regionCode": "11650",
-      "regionName": "서초구",
-      "dong": "서초동",
-      "name": "풍림아이원플러스",
-      "areaBand": 35,
-      "builtYear": 2004,
-      "latestMonth": "2026-05",
-      "latestPrice": 36500,
-      "avgPrice12m": 35283,
-      "monthsCount": 20,
-      "totalTrades": 25
-    },
-    {
       "id": "11680-마일스디오빌-35",
       "regionCode": "11680",
       "regionName": "강남구",
@@ -23917,6 +23903,20 @@
       "avgPrice12m": 37850,
       "monthsCount": 28,
       "totalTrades": 42
+    },
+    {
+      "id": "11650-풍림아이원플러스-35",
+      "regionCode": "11650",
+      "regionName": "서초구",
+      "dong": "서초동",
+      "name": "풍림아이원플러스",
+      "areaBand": 35,
+      "builtYear": 2004,
+      "latestMonth": "2026-11",
+      "latestPrice": 35000,
+      "avgPrice12m": 35950,
+      "monthsCount": 21,
+      "totalTrades": 26
     },
     {
       "id": "11680-한화진넥스빌-40",
@@ -24157,20 +24157,6 @@
       "totalTrades": 11
     },
     {
-      "id": "11440-현대벤처빌-35",
-      "regionCode": "11440",
-      "regionName": "마포구",
-      "dong": "노고산동",
-      "name": "현대벤처빌",
-      "areaBand": 35,
-      "builtYear": 2002,
-      "latestMonth": "2026-11",
-      "latestPrice": 29000,
-      "avgPrice12m": 27698,
-      "monthsCount": 24,
-      "totalTrades": 34
-    },
-    {
       "id": "11650-방배대우디오빌-30",
       "regionCode": "11650",
       "regionName": "서초구",
@@ -24183,6 +24169,20 @@
       "avgPrice12m": 28654,
       "monthsCount": 40,
       "totalTrades": 74
+    },
+    {
+      "id": "11440-현대벤처빌-35",
+      "regionCode": "11440",
+      "regionName": "마포구",
+      "dong": "노고산동",
+      "name": "현대벤처빌",
+      "areaBand": 35,
+      "builtYear": 2002,
+      "latestMonth": "2026-12",
+      "latestPrice": 28250,
+      "avgPrice12m": 27779,
+      "monthsCount": 25,
+      "totalTrades": 35
     },
     {
       "id": "11650-풍림아이원플러스-30",
